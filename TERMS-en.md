@@ -2,13 +2,13 @@
 
 This translation is provided for reference only. The Japanese text is the only binding version (Standard Terms, Article 8, Paragraph 2).
 
-MIZPRISM (the "Licensor") grants the User a licence to use the Tool, as defined in these MizFR World Terms of Use (these "Terms"), in accordance with these Terms (the "License"). Read these Terms before you start using the Tool. By purchasing, downloading, installing or otherwise starting to use the Tool in any manner, the User is deemed to have agreed to these Terms. A User who is a minor or otherwise has limited legal capacity must obtain the consent of a legal representative, such as a parent or guardian, before agreeing to these Terms.
+MIZPRISM (the "Licensor") grants the User a license to use the Tool, as defined in these MizFR World Terms of Use (these "Terms"), in accordance with these Terms (the "License"). The User should read these Terms before starting to use the Tool. By purchasing, downloading, installing or otherwise starting to use the Tool in any manner, the User is deemed to have agreed to these Terms. A User who is a minor or otherwise has limited legal capacity must obtain the consent of a legal representative, such as a parent or guardian, before agreeing to these Terms.
 
 ## Specific Terms
 
 ### 1. Subject of the License (the Tool)
 
-All files included in the MizFR World package (a Unity Editor extension), including its programs, shaders and documentation, and new versions of it.
+All files included in the MizFR World package (a Unity Editor extension), including its programs, shaders and documentation.
 
 ### 2. Conditions of Use
 
@@ -34,33 +34,36 @@ All files included in the MizFR World package (a Unity Editor extension), includ
 **(4) What the User must not do**
 
 11. Distribute, sell or lend the Tool (in whole or in part, including edited versions) to any third party. This includes bundling it with other products, publishing it on shared drives or repositories, and placing it where people other than the purchaser can use it.
-12. Analyse the Tool's programs by decompiling, disassembling or other reverse engineering, remove their obfuscation, or publish the results of such analysis, except where the law does not allow this to be restricted.
+12. Analyze the Tool's programs by decompiling, disassembling or other reverse engineering, remove their obfuscation, or publish the results of such analysis, except where the law does not allow this to be restricted.
 13. Make an Assignment of Rights and Obligations, etc. under these Terms, except for passing the Tool on as a BOOTH gift before the recipient starts using it.
 14. Represent the Tool as the User's own work.
 
 **(5) Third-party software**
 
 15. The Tool does not include the VRChat SDK or lilToon. The User installs them in accordance with their own terms.
-16. Third-party software included in the Tool (meshoptimizer, the code the obfuscator Obfuscar adds to the programs, the parts reproduced from lilToon's shaders, and the parts reproduced from Unity's built-in Standard shaders) is subject to its own licence, the MIT License (Standard Terms, Article 4, Paragraph 2). The list and the full licence texts are in the bundled THIRD-PARTY-NOTICES.
+16. Third-party software included in the Tool (meshoptimizer, the code the obfuscation tool Obfuscar adds to the programs, the parts reproduced from lilToon's shaders, and the parts reproduced from Unity's built-in Standard shaders) is subject to its own license, the MIT License (Standard Terms, Article 4, Paragraph 2). The list and the full license texts are in third-party-notices.txt in the zip's "other" folder and in THIRD-PARTY-NOTICES.md in the package.
 
 **(6) New versions**
 
-17. Purchasers can download new versions of the Tool from their BOOTH purchase history at no additional charge. The Licensor does not promise to keep releasing new versions.
+17. Purchasers can download new versions of the Tool from their BOOTH purchase history at no additional charge. The Licensor does not guarantee that new versions will continue to be provided.
 
 **(7) Refunds**
 
 18. As the Tool is a downloadable product, refunds after purchase are not accepted in principle.
-19. However, if the Tool does not work as described on the product page when used in the operating environment stated on the product page, the Licensor will fix it in a new version. If it cannot be fixed, the Licensor will refund the price. As BOOTH does not handle refunds for downloadable products, the method of refund will be agreed through BOOTH messages.
+19. However, if the Tool does not work as described on the product page when used in the "Requirements" and "Tested versions" stated under "Operating environment" on the product page (the "Operating Environment"), the Licensor will fix it in a new version. If it cannot be fixed, the Licensor will refund the price.
+20. If the User uses the Tool with a version not listed in "Tested versions" (of Unity, VRChat SDK, lilToon or others), it is not eligible for a refund. Problems in that case are still accepted as reports, and those that can be fixed will be fixed in a new version.
+21. If investigation shows that the cause of a problem lies outside the Tool (in other tools, shaders or the like) and the Tool works as described on the product page, it is not eligible for a refund. Where the Tool is part of the cause, the problem is to be fixed in a new version and, if it cannot be fixed, is eligible for a refund.
+22. As BOOTH does not handle refunds for downloadable products, the method of refund will be agreed through BOOTH messages.
 
 **(8) Other**
 
-20. Credit: not required.
+23. Credit: not required.
 
 ### 3. Special Notes
 
 1. The Tool grants the User no rights in the VRChat SDK or in any other material provided by VRChat Inc.
-2. The Licensor may stop selling the Tool if VRChat Inc. asks it to.
-3. If sales stop, a User who obtained the Tool before then may continue to use the versions they obtained, under these Terms.
+2. The Licensor may end sales of the Tool if VRChat Inc. requests it.
+3. If sales end, a User who obtained the Tool before then may continue to use the versions they obtained, under these Terms.
 
 ### 4. Licensor and contact
 
@@ -73,7 +76,7 @@ The License begins on the day the User becomes a User and has no fixed term. The
 
 ### 6. Version of these Terms
 
-1.0
+1.1
 
 ## Standard Terms
 
@@ -88,10 +91,10 @@ Terms used in these Terms are defined as follows.
 
 ### Article 2 (License)
 
-1. The Licensor grants the User a non-exclusive, worldwide licence for the User's own use of the Tool, by the methods described in these Terms, for the period stated in the Specific Terms. However, a User who is a minor or otherwise has limited legal capacity must obtain the consent of a legal representative in advance.
+1. The Licensor grants the User a non-exclusive, worldwide license for the User's own use of the Tool, by the methods described in these Terms, for the period stated in the Specific Terms. However, a User who is a minor or otherwise has limited legal capacity must obtain the consent of a legal representative in advance.
 2. Where the Specific Terms and the Standard Terms conflict, the Specific Terms prevail. The Special Notes prevail over all other provisions.
 3. The User may copy the Tool for use within the scope of the License.
-4. Permission to upload worlds that contain Output to an online service includes permission to grant the service a sublicence of the rights in the Output, to the minimum extent the service requires for that purpose. This includes, for example, a case where the operator of the service requires a sublicence to use, copy or distribute the Output in order to provide its service.
+4. Permission to upload worlds that contain Output to an online service includes permission to grant the service a sublicense of the rights in the Output, to the minimum extent the service requires for that purpose. This includes, for example, a case where the operator of the service requires a sublicense to use, copy or distribute the Output in order to provide its service.
 5. Any use of the Tool in a manner not described in these Terms requires the Licensor's explicit permission in advance.
 
 ### Article 3 (Disclaimer)
@@ -102,14 +105,14 @@ Terms used in these Terms are defined as follows.
 ### Article 4 (Ownership of Rights; Open Source Software, etc.)
 
 1. The intellectual property rights, including copyright, and other rights in the Tool (in whole or in part, in any form) belong to the Licensor or third parties. Except as expressly provided in these Terms, the Licensor grants no rights to the User.
-2. The Tool includes software in which third parties hold rights, and open source software. These are licensed under the individual licences that apply to them (the "Open Source Licences, etc."). These Terms do not restrict the User's rights under the Open Source Licences, etc., nor grant any rights in their place. Where these Terms conflict with any of the Open Source Licences, etc., the latter prevails to the extent of the conflict.
+2. The Tool includes software in which third parties hold rights, and open source software. These are licensed under the individual licenses that apply to them (the "Open Source Licenses, etc."). These Terms do not restrict the User's rights under the Open Source Licenses, etc., nor grant any rights in their place. Where these Terms conflict with any of the Open Source Licenses, etc., the latter prevails to the extent of the conflict.
 
 ### Article 5 (Prohibited Acts; Termination)
 
 1. The User shall not use the Tool for any of the following:
    1. infringing the intellectual property rights (including copyrights, patents and trademarks), privacy, name rights, portrait rights, etc. of the Licensor or any third party;
    2. violating the terms of a service provided by the Licensor or any third party and causing damage;
-   3. defaming any individual or organisation, or damaging their reputation;
+   3. defaming any individual or organization, or damaging their reputation;
    4. any act that violates or may violate these Terms, laws and regulations, or public order and morals;
    5. any act that causes disadvantage to the Licensor or any third party, or damages their credibility;
    6. hindering the distribution, update or withdrawal of the Tool by the Licensor or a third party designated by the Licensor;
